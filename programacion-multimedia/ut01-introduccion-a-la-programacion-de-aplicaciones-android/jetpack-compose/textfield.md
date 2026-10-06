@@ -38,7 +38,7 @@ layout:
 fun BasicTextField() {
     TextField(
         value = "",
-        onValueChange = { // TODO lo implementaremos más adelante },
+        onValueChange = { /* TODO lo implementaremos más adelante */ },
         label = { Text("Ingresa tu nombre") }
     )
 }
@@ -58,7 +58,7 @@ La etiqueta es un texto que aparece dentro del campo, indicando al usuario qué 
 ```kotlin
 TextField(
     value = "",
-    onValueChange = { // TODO lo implementaremos más adelante  },
+    onValueChange = { /* TODO lo implementaremos más adelante */  },
     label = { Text("Nombre completo") }
 )
 ```
@@ -70,7 +70,7 @@ El placeholder es el texto que se muestra mientras el usuario no ha ingresado ni
 ```kotlin
 TextField(
     value = "",
-    onValueChange = { // TODO lo implementaremos más adelante },
+    onValueChange = { /* TODO lo implementaremos más adelante */ },
     placeholder = { Text("Ejemplo: Juan Pérez") }
 )
 ```
@@ -82,7 +82,7 @@ Puedes controlar el número máximo de líneas que el usuario puede escribir en 
 ```kotlin
 TextField(
     value = "",
-    onValueChange = { // TODO lo implementaremos más adelante },
+    onValueChange = { /* TODO lo implementaremos más adelante */ },
     label = { Text("Descripción") },
     maxLines = 3  // Limitar a 3 líneas
 )
@@ -95,7 +95,7 @@ Si se desea que el `TextField` sea de una sola línea
 ```kotlin
 TextField(
     value = "",
-    onValueChange = { // TODO lo implementaremos más adelante },
+    onValueChange = { /* TODO lo implementaremos más adelante */ },
     label = { Text("Título") },
     singleLine = true
 )
