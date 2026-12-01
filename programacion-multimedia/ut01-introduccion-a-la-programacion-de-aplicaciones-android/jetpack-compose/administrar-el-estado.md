@@ -113,10 +113,9 @@ fun EjemploRememberSaveable() {
 `derivedStateOf` se usa para crear un nuevo estado que depende de otro, optimizando así el número de recomposiciones.
 
 ```kotlin
-val scrollState = rememberScrollState()
-val isScrolledToEnd = remember {
-    derivedStateOf { scrollState.value == scrollState.maxValue }
-}
+var name by remember { mutableStateOf("") }
+var surname by remember { mutableStateOf("") }
+val nameAndSurname = by remember { derivedStateOf { "$name $surname" } }
 ```
 
 ### Azúcar sintático con by
